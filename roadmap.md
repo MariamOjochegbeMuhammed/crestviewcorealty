@@ -1,0 +1,4 @@
+- [ ] Create premium design tokens, imagery, shared navigation/footer, and homepage.
+- [ ] Build About, Properties/details, Services, Projects/details, and Insights pages with working filters/galleries.
+- [ ] Build Contact with validated, honest enquiry and viewing-request flows; add Privacy and Terms pages.
+- [ ] Verify routes, metadata, interactions, mobile layout, and preview logs; commit the finished work.
