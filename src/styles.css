@@ -368,23 +368,7 @@ html {
   }
 }
 
-@media (max-width: 767px) {
-  .hero-stage {
-    min-height: min(740px, 76svh);
-  }
-
-  .hero-image {
-    object-position: 63% center;
-  }
-
-  .hero-scrim {
-    background: linear-gradient(90deg, color-mix(in oklab, var(--brand-navy) 76%, transparent), color-mix(in oklab, var(--brand-navy) 27%, transparent)), linear-gradient(0deg, color-mix(in oklab, var(--brand-navy) 58%, transparent), transparent 75%);
-  }
-
-  .hero-copy {
-    padding-block: 4.5rem 4rem;
-  }
-
+@media (max-width: 1023px) {
   .site-nav-mobile {
     position: absolute;
     top: 100%;
@@ -417,6 +401,25 @@ html {
   .site-nav-mobile .site-nav-link[aria-current="page"]::after {
     display: none;
   }
+}
+
+@media (max-width: 767px) {
+  .hero-stage {
+    min-height: min(740px, 76svh);
+  }
+
+  .hero-image {
+    object-position: 63% center;
+  }
+
+  .hero-scrim {
+    background: linear-gradient(90deg, color-mix(in oklab, var(--brand-navy) 76%, transparent), color-mix(in oklab, var(--brand-navy) 27%, transparent)), linear-gradient(0deg, color-mix(in oklab, var(--brand-navy) 58%, transparent), transparent 75%);
+  }
+
+  .hero-copy {
+    padding-block: 4.5rem 4rem;
+  }
+
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -339,7 +339,7 @@ export function PropertiesPage() {
   const cleanQuery = query.trim().toLowerCase();
   const cleanLocation = location.trim().toLowerCase();
   const filteredProperties = propertyListings.filter((property) => {
-    const categoryMatches = category === "All Properties" || property.categories.includes(category);
+    const categoryMatches = category === "All Properties" || property.categories.some((entry) => entry === category);
     const queryMatches = cleanQuery.length === 0 || `${property.title} ${property.development.title} ${property.development.location} ${property.type}`.toLowerCase().includes(cleanQuery);
     const locationMatches = cleanLocation.length === 0 || property.development.location.toLowerCase().includes(cleanLocation);
     const typeMatches = type === "All property types" || property.type === type;

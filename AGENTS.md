@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep public Crestview content on TanStack file routes and share supplied business facts through `src/lib/crestview-content.ts` so page URLs stay crawlable and facts stay consistent.
+- Keep enquiry forms client-only until a delivery service is connected; never imply that an email draft is sent or saved by the site.
